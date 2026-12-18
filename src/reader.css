@@ -412,4 +412,6 @@
   .markdown .copy { display: none; }
   .markdown .diagram svg { max-width: 100%; height: auto; }
   .markdown .code-block, .markdown pre, .markdown img, .markdown table, .markdown .diagram { break-inside: avoid; }
+  /* A heading stays on the same page as what it introduces. */
+  .markdown h1, .markdown h2, .markdown h3, .markdown h4, .markdown h5, .markdown h6 { break-after: avoid; }
 }
